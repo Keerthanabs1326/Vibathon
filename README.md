@@ -270,6 +270,6 @@ For a simpler deployment that supports WebSockets, file uploads, and persistent 
 
 ---
 
-## License
+## License.
 
 This project is built for MIT Mysuru internal use.
