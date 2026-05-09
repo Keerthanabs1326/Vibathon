@@ -1,0 +1,16 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+uploads/
+database.sqlite
+database.sqlite-journal
+campus-dev.err
+campus-dev.out
+*.err
+*.out
+.vscode/

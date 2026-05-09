@@ -1,0 +1,6 @@
+{
+  "name": "HireSphere Campus",
+  "description": "A comprehensive placement management system for students, recruiters, and placement admins.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
